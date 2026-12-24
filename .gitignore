@@ -1,0 +1,54 @@
+# ==========================================
+# GLOBAL EDUCATION ANALYTICS
+# ==========================================
+
+# Raw UNESCO datasets
+data/raw/
+
+# Processed datasets
+data/processed/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Test coverage
+.coverage
+htmlcov/
